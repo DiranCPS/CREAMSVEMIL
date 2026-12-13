@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="하늘봇이 처리할 수 있는 정보와 개인정보 처리 목적을 설명하는 초안입니다." />
+    <meta name="description" content="하늘봇이 처리하는 정보, 이용 목적, 보유 및 문의 방법을 안내합니다." />
     <meta name="theme-color" content="#f7f8fc" />
-    <title>하늘봇 개인정보처리방침 초안 | CREAMSVEMIL</title>
+    <title>하늘봇 개인정보처리방침 | CREAMSVEMIL</title>
     <link rel="stylesheet" href="../../style.css" />
     <script src="../../script.js" defer></script>
   </head>
@@ -30,22 +30,22 @@
       </nav>
 
       <header class="policy-header">
-        <span class="policy-status">초안 · 처리 항목 및 보유기간 확정 필요</span>
+        <span class="policy-status">개인정보 안내 · 실제 운영환경 확인 권장</span>
         <p class="section-kicker">HAENEULBOT / PRIVACY</p>
         <h1>하늘봇 개인정보처리방침</h1>
-        <p>현재 코드에서 확인되는 데이터 항목과 기능별 처리 흐름을 정리한 초안입니다.</p>
-        <p class="policy-meta">시행일: <span class="policy-placeholder">[시행일 입력]</span> · 개인정보처리자: <span class="policy-placeholder">[운영 주체·연락처 입력]</span></p>
+        <p>현재 코드에서 확인되는 데이터 항목과 기능별 처리 흐름, 문의 방법을 안내합니다.</p>
+        <p class="policy-meta">시행일: 2026년 12월 14일 · 개인정보 문의: <a href="mailto:diran_you@naver.com">diran_you@naver.com</a></p>
       </header>
 
       <aside class="policy-notice">
-        이 문서는 기술적 동작을 근거로 작성했으며 법률 검토가 끝난 확정 정책이 아닙니다.
-        특히 보유기간, 삭제 요청 절차, 운영자 신원, 호스팅 환경, 제공자별 처리 조건을 확인한 뒤 공개해야 합니다.
+        이 안내는 코드와 운영자가 확인한 보유·삭제 방식을 반영했습니다. 법률 자문은 아니며,
+        운영자의 법적 명칭·주소, 호스팅·백업 환경, AI/Pushbullet 제공자의 실제 처리 조건은 운영자가 확인해야 합니다.
       </aside>
 
       <article class="policy-document">
         <section>
           <h2>1. 개인정보처리자 및 적용 범위</h2>
-          <p>하늘봇 운영 주체는 <span class="policy-placeholder">[개인정보처리자 명칭·성명, 주소, 연락처 입력]</span>입니다. 이 방침은 Discord에서 제공되는 하늘봇 기능에 적용됩니다. 홈페이지 방문 기록 등 웹 호스팅 사업자의 처리 내역은 해당 사업자의 정책도 확인해야 합니다.</p>
+          <p>하늘봇 개인정보 문의처는 <a href="mailto:diran_you@naver.com">diran_you@naver.com</a> 및 <a href="https://discord.gg/KDe4AEKSX7" target="_blank" rel="noopener noreferrer">운영자 Discord 서버</a>입니다. 개인정보처리자의 법적 명칭·주소는 <span class="policy-placeholder">운영자가 별도로 확인해 공개해야 합니다</span>. 이 방침은 Discord에서 제공되는 하늘봇 기능에 적용됩니다. 홈페이지 방문 기록 등 웹 호스팅 사업자의 처리는 해당 사업자의 정책도 적용될 수 있습니다.</p>
         </section>
 
         <section>
@@ -61,39 +61,39 @@
 
         <section>
           <h2>3. 메시지 내용 처리 및 외부 AI 제공자</h2>
-          <p>하늘봇은 Discord 메시지 내용 접근 권한이 활성화되어 있고, 자동인식·양식 확인 또는 서버 규칙 판정이 설정된 채널에서는 메시지 내용을 기능 처리에 사용할 수 있습니다. 코드에서 확인한 SQLite 데이터베이스 스키마에는 일반 메시지 원문을 저장하는 항목은 없지만, 경고 기록에는 관련 메시지 ID와 판정 사유가 남을 수 있습니다. 실제 로그·호스팅 설정은 별도로 확인해야 합니다.</p>
-          <p>서버 관리자가 AI 규칙 판정을 설정하고 필요한 API 키를 구성한 경우에만, 판정 대상 메시지 내용(최대 2,000자)과 해당 서버의 규칙(최대 4,000자)이 설정된 생성형 AI API로 전송됩니다. 기본 API 주소는 Google Gemini이며 운영자가 호환 API 주소로 변경할 수 있습니다. 따라서 실제 제공자·처리 위치·보유기간은 서버 운영 설정에 따라 달라질 수 있습니다.</p>
-          <p><span class="policy-placeholder">[사용 중인 AI 제공자, 처리 위탁 여부·국외 이전 해당 여부, 제공자 정책 및 이용 중단 방법을 확인해 기재]</span></p>
+          <p>Discord 메시지 내용 접근 권한이 활성화된 상태에서 자동인식·양식 확인 또는 규칙 판정이 설정된 채널의 메시지는 해당 기능 처리에 사용됩니다. 확인한 SQLite 데이터베이스 스키마에는 일반 메시지 원문 저장 항목이 없지만, 규칙 위반 경고 기록에는 메시지 ID와 판정 사유가 저장될 수 있습니다. Discord의 자체 메시지 기록 및 별도 운영 로그는 이 데이터베이스와 다를 수 있습니다.</p>
+          <p>AI 규칙 판정 기능과 API 키가 설정된 경우에만 판정 대상 메시지 내용(최대 2,000자)과 해당 서버의 규칙(최대 4,000자)이 설정된 생성형 AI API로 전송됩니다. 기본 API 주소는 Google Gemini이며 운영자는 호환 API 주소를 설정할 수 있습니다. 해당 기능을 사용하지 않으려면 서버 관리자가 AI 규칙 판정을 설정하지 않아야 합니다.</p>
+          <p>Google 또는 대체 API 제공자의 처리 위치, 보유기간, 처리 위탁·국외 이전에 관한 구체적 사항은 실제 설정된 제공자의 약관과 개인정보 정책을 확인해야 합니다. 민감정보는 메시지나 규칙에 입력하지 마세요.</p>
         </section>
 
         <section>
           <h2>4. 제3자 서비스 및 선택 기능</h2>
           <ul>
             <li><strong>Discord:</strong> 봇 기능을 제공하기 위해 Discord API를 이용합니다. Discord가 계정·메시지 등 정보를 처리하는 내용은 Discord의 정책을 따릅니다.</li>
-            <li><strong>자동 충전 연동:</strong> 서버 관리자가 Pushbullet 연동을 설정하면 은행 앱 알림 기반 충전 확인 기능이 동작할 수 있습니다. 알림에 포함되는 입금자명·금액 등의 실제 항목과 Pushbullet 처리 여부·보유기간은 <span class="policy-placeholder">[운영 설정 및 Pushbullet 정책 확인 후 기재]</span>해야 합니다.</li>
+            <li><strong>자동 충전 연동:</strong> 서버 관리자가 Pushbullet 연동을 설정하면 은행 앱 알림 기반 충전 확인 기능이 동작할 수 있습니다. 충전 확인을 위해 은행 알림에 포함된 입금자명·금액 등의 텍스트가 사용될 수 있습니다. Pushbullet으로 전달되는 실제 알림 범위와 보유기간은 서버 운영 설정 및 Pushbullet 정책에 따릅니다.</li>
             <li><strong>웹사이트 호스팅:</strong> 이 안내 사이트를 GitHub Pages에 배포할 경우 방문 요청에 관한 기술 정보의 처리는 GitHub의 관련 정책 및 실제 설정을 확인해야 합니다. 현재 저장소 코드에는 자체 분석 스크립트나 추적용 쿠키가 포함되어 있지 않습니다.</li>
           </ul>
         </section>
 
         <section>
           <h2>5. 보유 및 이용 기간</h2>
-          <p>관련 기능은 로컬 SQLite 데이터베이스와 서버 설정 파일에 데이터를 저장합니다. 확인한 코드에서는 모든 이용 기록을 일정 기간 후 자동 삭제하는 공통 기능을 찾지 못했습니다. 따라서 실제 운영 중인 보유 기간과 백업 삭제 주기는 <span class="policy-placeholder">[데이터베이스별 보유기간·파기 시점 입력]</span>으로 확정해야 합니다.</p>
-          <p>봇을 서버에서 제거해도 운영 서버의 저장 파일이 자동으로 삭제된다고 단정할 수 없습니다. 기능별 삭제 방식과 요청 후 처리 시점은 <span class="policy-placeholder">[삭제 절차·처리 기한·담당자 입력]</span>을 확인해 안내하세요.</p>
+          <p>기능 데이터는 SQLite 데이터베이스와 서버 설정 파일에 저장됩니다. 현재 코드에는 이용 기록 전체를 일정 기간 후 자동 삭제하는 기능이 확인되지 않았으므로, 기록은 운영자가 수동으로 삭제할 때까지 보유될 수 있습니다. 백업·서버 로그의 별도 보유 기간은 실제 호스팅 설정에 따라 다를 수 있습니다.</p>
+          <p>봇을 서버에서 제거해도 저장된 데이터가 자동으로 삭제되지는 않습니다. 삭제 요청은 아래 문의처로 접수할 수 있으며, 운영자가 요청을 확인하고 관련 기록을 수동으로 처리합니다. 백업이나 제3자 서비스에 남은 정보의 삭제에는 별도 시간이 걸릴 수 있습니다.</p>
         </section>
 
         <section>
           <h2>6. 정보주체의 요청</h2>
-          <p>열람·정정·삭제·처리 제한 또는 문의를 접수하는 방법과 본인 확인 절차는 <span class="policy-placeholder">[요청 접수 채널, 본인 확인 방법, 처리 기한 입력]</span>으로 안내합니다. Discord에서 제공하는 정보의 변경·삭제 요청은 Discord 또는 해당 서버 운영자에게 별도로 요청해야 할 수 있습니다.</p>
+          <p>열람·정정·삭제 또는 처리 관련 요청은 <a href="mailto:diran_you@naver.com">diran_you@naver.com</a> 또는 <a href="https://discord.gg/KDe4AEKSX7" target="_blank" rel="noopener noreferrer">운영자 Discord 서버</a>로 접수할 수 있습니다. 운영자는 요청자와 대상 기록을 확인하기 위해 추가 정보를 요청할 수 있습니다. Discord가 직접 보유하는 계정·메시지 정보는 Discord 또는 해당 서버 운영자에게 별도로 요청해야 할 수 있습니다.</p>
         </section>
 
         <section>
           <h2>7. 안전성 확보 및 문의</h2>
-          <p>운영자는 실제 호스팅 환경, 데이터베이스 접근 권한, 백업·비밀정보 관리 및 침해 사고 대응 절차를 확인하고 적절한 보호 조치를 마련해야 합니다. 구체적인 조치와 개인정보 문의 담당자는 <span class="policy-placeholder">[보호 조치 및 개인정보 보호 담당자 입력]</span>으로 확정하세요.</p>
+          <p>서비스 데이터는 봇 운영 환경의 로컬 데이터베이스와 설정 파일에 저장됩니다. 운영자는 운영 서버의 접근 권한, 백업, 비밀정보 관리 및 침해 대응 절차를 안전하게 관리해야 합니다. 구체적인 호스팅 사업자와 보안 조치는 실제 운영환경에 따라 달라질 수 있습니다.</p>
         </section>
 
         <section>
           <h2>8. 방침 변경</h2>
-          <p>이 방침의 변경일, 공지 방식 및 적용일은 <span class="policy-placeholder">[변경 공지 방법 및 시행일 입력]</span>으로 정합니다.</p>
+          <p>변경된 방침과 적용일은 이 홈페이지 또는 운영자 Discord 서버에 게시합니다. 개인정보 관련 문의는 <a href="mailto:diran_you@naver.com">diran_you@naver.com</a>으로 보낼 수 있습니다.</p>
         </section>
       </article>
 
@@ -105,7 +105,7 @@
 
     <footer class="site-footer">
       <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">C</span><span>CREAMSVEMIL</span></a>
-      <p>하늘봇 개인정보처리방침 초안</p>
+      <p>하늘봇 개인정보처리방침 · 시행일 2026.12.14</p>
       <span class="footer-copy">© <span id="current-year"></span> CREAMSVEMIL</span>
     </footer>
   </body>
